@@ -6,3 +6,5 @@ Följande information ska finnas på den färdiga webbplatsen
 * Festen - hör av dig till värdarna, info om värdarna. 
 
 Vems röst? "Kajsa och Samuel önskar sig" eller "Vi önskar oss"
+
+Värdarnas adress kajsa.samuel.vardar (at) gmail
